@@ -3,5 +3,5 @@ class UsersController < ApplicationController
   end
 
 end
-def xyx
+def xyz
 end

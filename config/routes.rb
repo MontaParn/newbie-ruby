@@ -1,4 +1,5 @@
 Rails.application.routes.draw do
+  get "homework/index"
   get "users/index"
   get "users/xyz"
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html
